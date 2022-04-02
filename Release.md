@@ -1,4 +1,4 @@
-```
+```bash
 git checkout develop
 git checkout -b release-x.x.x
 // change package.json version, update changelogs
