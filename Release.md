@@ -1,9 +1,32 @@
-```console
+## Steps
+1. Go to `develop` branch
+
+```
 git checkout develop
+```
+
+2. Update `develop` branch with Github latest version
+
+```
+git pull [remote] develop
+```
+
+3. Create a new branch with the release name/version
+
+```
 git checkout -b release-x.x.x
-// change package.json version, update changelogs
+```
+
+4.Change package.json version, update the CHANGELOGS.md file
+
+5. Add the files changed, commit, push
+
+```
 git add .
 git commit -m"Release x.x.x"
-git push
-// open a pr using master as base
+git push [remote] [release-x.x.x]
 ```
+
+6. open a pr using master as base
+
+7. When ready to merge, don't forget to *NOT USE* squash merge
