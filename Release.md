@@ -30,3 +30,5 @@ git push [remote] [release-x.x.x]
 6. open a pr using master as base
 
 7. When ready to merge, don't forget to **NOT USE** squash merge
+
+8. Update `develop` with latest version of `master`
