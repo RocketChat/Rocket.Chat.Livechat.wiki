@@ -17,7 +17,7 @@ git pull [remote] develop
 git checkout -b release-x.x.x
 ```
 
-4.Change package.json version, update the CHANGELOGS.md file
+4. Change package.json version, update the CHANGELOGS.md file
 
 5. Add the files changed, commit, push
 
@@ -29,4 +29,4 @@ git push [remote] [release-x.x.x]
 
 6. open a pr using master as base
 
-7. When ready to merge, don't forget to *NOT USE* squash merge
+7. When ready to merge, don't forget to **NOT USE** squash merge
