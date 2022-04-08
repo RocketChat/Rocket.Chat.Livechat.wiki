@@ -28,8 +28,8 @@ git push [remote] [release-x.x.x]
 ```
 
 6. Open a pr using master as base
-a) Title: Release x.x.x
-b) Description: New things from CHANGELOG.md
+    - Title: Release x.x.x
+    - Description: New things from CHANGELOG.md
 
 7. When ready to merge, don't forget to **NOT USE** squash merge
 
